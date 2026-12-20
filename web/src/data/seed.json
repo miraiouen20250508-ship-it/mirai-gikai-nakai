@@ -1,0 +1,1417 @@
+{
+  "fiscalYearLabel": "令和8年",
+  "yearOverview": "中井町議会の令和8年は、定例会4回（3月・6月・9月・12月）と臨時会3回（1月・7月・11月）の計7会期です。令和9年3月定例会は開催予定としてのみ触れています。\n最大の論点は生涯学習施設建設事業で、2月に町長が事業を一旦立ち止まる判断を示し、3月定例会では陳情2件の採択と合意形成プロセス改善の決議が全員賛成で可決され、一般質問でも4人が取り上げました。令和8年度一般会計当初予算は51億5,640万円で全員賛成で可決。9月は令和9年4月からの下水道使用料改定が賛成6・反対4、令和7年度一般会計決算認定が賛成7・反対3と意見が分かれました。7月臨時会で関野達夫議員が辞職し、定数12人・現員11人となっています。10月の町長選挙で戸村裕司町長が再選され、12月定例会で2期目の所信表明が行われました。\n公式一覧掲載は報告・陳情・決議・意見書・選任・継続審査等を含め計106件で、否決・不認定はなく、陳情は採択2件・不採択3件・継続審査1件です。議員別賛否は公式の採決表・議会だよりに公表されており、確認できた賛否数を掲載しています（議長は採決に加わりません）。一般質問は定例会4回で延べ25人、代表質疑の区分は公式資料で確認できませんでした。質問と回答は公式の一般質問PDFをもとに要約しています。",
+  "sessions": [
+    {
+      "id": "2026-01-extra1",
+      "name": "令和8年第1回臨時会（1月）",
+      "type": "臨時会",
+      "startDate": "2026-01-19",
+      "endDate": "2026-01-19",
+      "status": "held",
+      "overview": "令和7年度一般会計補正予算（第7号）1件を審議し、賛成9・反対2で可決しました（議員別賛否は公式の採決表に公表）。",
+      "notes": "審議結果PDF本文は取得できず、採決表で確認できた範囲を掲載しています。補正の内訳は未確認です。",
+      "bills": [
+        {
+          "id": "2026-01-extra1-1",
+          "number": "議案第1号",
+          "title": "令和7年度中井町一般会計補正予算（第7号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R80119saiketu.pdf",
+          "summary": "令和7年度一般会計の補正予算。内訳は公式審議結果PDF本文で未確認。",
+          "vote": "賛成9・反対2（議長除く11人）"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.town.nakai.kanagawa.jp/material/files/group/22/R80119saiketu.pdf"
+      ]
+    },
+    {
+      "id": "2026-03-regular1",
+      "name": "令和8年第1回定例会（3月）",
+      "type": "定例会",
+      "startDate": "2026-03-03",
+      "endDate": "2026-03-13",
+      "status": "held",
+      "overview": "令和8年度一般会計当初予算51億5,640万円など6会計予算を全員賛成で可決。生涯学習施設建設事業を一旦立ち止まる判断を受け、陳情2件（教育環境、比奈窪56プラン一時停止署名）を採択し、公共事業に係る合意形成プロセスの改善を求める決議を可決しました。一般質問7人のうち4人が生涯学習施設・比奈窪56プランを取り上げました。",
+      "bills": [
+        {
+          "id": "2026-03-regular1-c1",
+          "number": "陳情第1号",
+          "title": "今後の人口減少を見据えた教育環境の変化についての計画と、学校施設の改修や建て替えについての早期取り組みを求める陳情",
+          "result": "採択",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "文教民生常任委員会に付託され、3月13日に採択。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-c2",
+          "number": "陳情第2号",
+          "title": "1094筆の『比奈窪56プラン一時停止を求める署名』を踏まえた、公共事業に係る合意形成プロセスの改善を求める陳情",
+          "result": "採択",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "議会運営委員会に付託され、3月13日に採択。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-2",
+          "number": "議案第2号",
+          "title": "専決処分の承認を求めることについて（令和7年度中井町一般会計補正予算（第8号））",
+          "result": "承認",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "衆議院議員選挙事業費740万円。予算総額51億4,785万4千円。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-5",
+          "number": "議案第5号",
+          "title": "中井町職員の給与に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "自動車等使用者に係る通勤手当の人事院規則等改正に伴う改正。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-6",
+          "number": "議案第6号",
+          "title": "中井町国民健康保険税条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "子ども・子育て支援金制度創設に伴い支援納付金課税額を新設し、課税限度額・軽減判定所得を見直し。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-7",
+          "number": "議案第7号",
+          "title": "中井町介護保険条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "令和8年度保険料算定に係る給与所得控除額の見直し特例に伴う改正。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-8",
+          "number": "議案第8号",
+          "title": "中井町地区計画の区域内における建築物の制限に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "秦野中井インターチェンジ南土地区画整理事業の進捗に伴い地区整備計画を定める。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-9",
+          "number": "議案第9号",
+          "title": "中井町水道事業給水条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "秦野市との協定に基づき、区画整理事業区域内の秦野市域を新たに給水区域とする。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-10",
+          "number": "議案第10号",
+          "title": "中井町消防団員等公務災害補償条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "損害補償の基準を定める政令改正に伴う補償基礎額等の改正。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-17",
+          "number": "議案第17号",
+          "title": "令和7年度中井町一般会計補正予算（第9号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "9,150万7千円減額し総額50億5,634万7千円。物価高騰対策支援金等8,277万8千円、生涯学習施設建設事業6,946万4千円減額など。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-18",
+          "number": "議案第18号",
+          "title": "令和7年度中井町国民健康保険特別会計補正予算（第3号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "3,800万円減額し総額10億684万8千円。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-19",
+          "number": "議案第19号",
+          "title": "令和7年度中井町介護保険特別会計補正予算（第5号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "785万円減額し総額10億1,403万9千円。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-20",
+          "number": "議案第20号",
+          "title": "令和7年度中井町後期高齢者医療事業特別会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "330万5千円追加し総額2億2,365万7千円。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-3",
+          "number": "議案第3号",
+          "title": "中井町乳児等通園支援事業の設備及び運営に関する基準を定める条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "こども誰でも通園制度の創設に伴い、乳児等通園支援事業所の認可基準を定める。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-4",
+          "number": "議案第4号",
+          "title": "中井町特定乳児等通園支援事業の運営に関する基準を定める条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "こども誰でも通園制度の給付対象確認に係る運営基準を定める。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-11",
+          "number": "議案第11号",
+          "title": "令和8年度中井町一般会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "予算額51億5,640万円。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-12",
+          "number": "議案第12号",
+          "title": "令和8年度中井町国民健康保険特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "予算額10億4,428万3千円。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-13",
+          "number": "議案第13号",
+          "title": "令和8年度中井町介護保険特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "予算額10億4,676万円。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-14",
+          "number": "議案第14号",
+          "title": "令和8年度中井町後期高齢者医療事業特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "予算額2億5,760万4千円。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-15",
+          "number": "議案第15号",
+          "title": "令和8年度中井町下水道事業会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "予算額4億3,904万2千円（総支出額から減価償却費等を除いた額）。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-16",
+          "number": "議案第16号",
+          "title": "令和8年度中井町水道事業会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "予算額3億7,635万6千円（総支出額から減価償却費等を除いた額）。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-21",
+          "number": "議案第21号",
+          "title": "公共事業に係る合意形成プロセスの改善を求める決議について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "生涯学習施設建設事業を一旦立ち止まる判断を受け、今後の情報公開と住民合意の徹底を求める決議。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-03-regular1-r1",
+          "number": "報告",
+          "title": "議員・委員派遣結果報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf"
+        },
+        {
+          "id": "2026-03-regular1-k1",
+          "number": "閉会中継続審査",
+          "title": "議会運営及び議会活性化改革に関する調査・検討について",
+          "result": "閉会中の継続審査",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "議会運営委員会。"
+        },
+        {
+          "id": "2026-03-regular1-k2",
+          "number": "閉会中継続審査",
+          "title": "所管事務の調査について（南部地区の産業拠点形成に向けて）",
+          "result": "閉会中の継続審査",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "総務経済常任委員会。"
+        },
+        {
+          "id": "2026-03-regular1-k3",
+          "number": "閉会中継続審査",
+          "title": "所管事務の調査について（今後の学校教育について）",
+          "result": "閉会中の継続審査",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+          "summary": "文教民生常任委員会。"
+        }
+      ],
+      "questions": [
+        {
+          "member": "森丈嘉",
+          "kind": "一般質問",
+          "topic": "生涯学習施設建設の課題と今後の対応は",
+          "questionSummary": "事業を立ち止まる要因、補助金、コンサル委託、検討委員会、比奈窪56プランとの関係を質問。",
+          "answerSummary": "地域懇談会で慎重な意見が一定数あったため立ち止まる判断をし、検討委員会で規模・財政・駐車場等を整理すると答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/situmonR803.pdf"
+        },
+        {
+          "member": "尾尻孝和",
+          "kind": "一般質問",
+          "topic": "生涯学習施設建設事業への町民合意を形成するために",
+          "questionSummary": "検討委員会だけでなく町民への情報発信、規模の選択肢、財政見通しの提示を求めた。",
+          "answerSummary": "財政状況など将来負担の見通しを委員会と町民に分かりやすく示すと答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/situmonR803.pdf"
+        },
+        {
+          "member": "相原晃一",
+          "kind": "一般質問",
+          "topic": "常態化する酷暑への本町の総合的対策は",
+          "questionSummary": "熱中症対策の連携体制、高齢者・乳幼児支援、クールスポット、クーリングシェルターを質問。",
+          "answerSummary": "公共施設5か所をクーリングシェルターに指定し、警戒アラート時に防災行政無線で注意喚起すると答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/situmonR803.pdf"
+        },
+        {
+          "member": "加藤久美",
+          "kind": "一般質問",
+          "topic": "比奈窪56プランと行政責任を問う",
+          "questionSummary": "事業再開の重点、事業者・設計者選定の妥当性、立ち止まりの比奈窪56プランへの影響を質問。",
+          "answerSummary": "先送りではなく納得できる形へ整える決断とし、選定手続きの妥当性を説明。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/situmonR803.pdf"
+        },
+        {
+          "member": "多田勲",
+          "kind": "一般質問",
+          "topic": "行政DX推進計画の進捗と課題は",
+          "questionSummary": "DX計画、マイナンバーカード活用、学校端末更新、生成AI導入を質問。",
+          "answerSummary": "マイナンバーカード保有率約80％、書かない窓口開始、生成AI業務利用開始などを答弁。端末は令和8年8月更新予定。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/situmonR803.pdf"
+        },
+        {
+          "member": "井上泰弘",
+          "kind": "一般質問",
+          "topic": "井ノ口下地域の課題について問う",
+          "questionSummary": "市街化区域の道路・宅地開発、町道五分一幹線、農地整備、急傾斜地崩落防止を質問。",
+          "answerSummary": "用地協力の難しさや南部メガソーラーの土地利用方針未定などを説明。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/situmonR803.pdf"
+        },
+        {
+          "member": "曽我尚人",
+          "kind": "一般質問",
+          "topic": "生涯学習施設建設計画のこれまでの総括を",
+          "questionSummary": "目的・機能と需要見通し、防災拠点機能、経済・社会的効果、わいがやサロン、コンサル成果を質問。",
+          "answerSummary": "多世代の集いと憩いの場を目指し、72時間対応の非常用発電等を想定していたと答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/situmonR803.pdf"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+        "https://www.town.nakai.kanagawa.jp/material/files/group/22/situmonR803.pdf"
+      ]
+    },
+    {
+      "id": "2026-06-regular2",
+      "name": "令和8年第2回定例会（6月）",
+      "type": "定例会",
+      "startDate": "2026-06-02",
+      "endDate": "2026-06-05",
+      "status": "held",
+      "overview": "条例改正4件、学習用コンピュータ購入契約、一般会計補正予算、農業委員会委員7人の任命同意などを全員賛成で可決・同意しました。一般質問は7人。",
+      "bills": [
+        {
+          "id": "2026-06-regular2-22",
+          "number": "議案第22号",
+          "title": "専決処分の承認を求めることについて（中井町税条例の一部を改正する条例）",
+          "result": "承認",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "軽自動車税の環境性能割廃止等に伴う改正。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-06-regular2-23",
+          "number": "議案第23号",
+          "title": "中井町印鑑条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "特定在留カード等でもコンビニ交付で印鑑登録証明が取得できるようにする。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-06-regular2-24",
+          "number": "議案第24号",
+          "title": "中井町国民健康保険税条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "国民健康保険税の減額規定の引用法令の条ずれ見直し。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-06-regular2-25",
+          "number": "議案第25号",
+          "title": "中井町火入れに関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "林野火災注意報・警報の運用開始に伴う火入れ規制の見直し。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-06-regular2-26",
+          "number": "議案第26号",
+          "title": "中井町消防団員等公務災害補償条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "非常勤消防団員等の葬祭補償額改定に伴う改正。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-06-regular2-27",
+          "number": "議案第27号",
+          "title": "物品購入契約の締結について（令和8年度中井町立小・中学校学習用コンピュータ等購入）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "学習用端末の計画的更新。契約金額3,075万9,300円。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-06-regular2-28",
+          "number": "議案第28号",
+          "title": "令和8年度中井町一般会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "428万5千円追加し総額51億6,068万5千円。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-06-regular2-rep1",
+          "number": "報告第1号",
+          "title": "令和7年度中井町一般会計繰越明許費繰越報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "物価高騰対策支援金等8,244万8千円など5事業を令和8年度へ繰越。"
+        },
+        {
+          "id": "2026-06-regular2-rep2",
+          "number": "報告第2号",
+          "title": "令和7年度中井町一般会計継続費逓次繰越報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "中村小学校エレベーターリニューアル事業392万6千円を逓次繰越。"
+        },
+        {
+          "id": "2026-06-regular2-29",
+          "number": "議案第29号",
+          "title": "中井町農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "金子和夫氏を農業委員会委員に任命することへの同意。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-06-regular2-30",
+          "number": "議案第30号",
+          "title": "中井町農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "井上恵一氏を農業委員会委員に任命することへの同意。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-06-regular2-31",
+          "number": "議案第31号",
+          "title": "中井町農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "鈴木優氏を農業委員会委員に任命することへの同意。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-06-regular2-32",
+          "number": "議案第32号",
+          "title": "中井町農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "相原久雄氏を農業委員会委員に任命することへの同意。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-06-regular2-33",
+          "number": "議案第33号",
+          "title": "中井町農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "多田伸治氏を農業委員会委員に任命することへの同意。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-06-regular2-34",
+          "number": "議案第34号",
+          "title": "中井町農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "権守章氏を農業委員会委員に任命することへの同意。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-06-regular2-35",
+          "number": "議案第35号",
+          "title": "中井町農業委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "小澤耕一氏を農業委員会委員に任命することへの同意。",
+          "vote": "全員賛成（議長除く11人）"
+        },
+        {
+          "id": "2026-06-regular2-r1",
+          "number": "報告",
+          "title": "総務経済常任委員会審査報告（所管事務の調査について）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf"
+        },
+        {
+          "id": "2026-06-regular2-k1",
+          "number": "閉会中継続審査",
+          "title": "議会運営及び議会活性化改革に関する調査・検討について",
+          "result": "閉会中の継続審査",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "議会運営委員会。"
+        },
+        {
+          "id": "2026-06-regular2-k2",
+          "number": "閉会中継続審査",
+          "title": "所管事務の調査について（南部地区の産業拠点形成に向けて／投票環境の整備について／今後の水道事業について）",
+          "result": "閉会中の継続審査",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "総務経済常任委員会。"
+        },
+        {
+          "id": "2026-06-regular2-k3",
+          "number": "閉会中継続審査",
+          "title": "所管事務の調査について（今後の学校教育について）",
+          "result": "閉会中の継続審査",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+          "summary": "文教民生常任委員会。"
+        }
+      ],
+      "questions": [
+        {
+          "member": "関野達夫",
+          "kind": "一般質問",
+          "topic": "持続可能な町になるためには",
+          "questionSummary": "消滅可能性自治体とされた中での地域コミュニティ、人材育成、雇用創出を質問。",
+          "answerSummary": "第七次総合計画でウェルビーイングを最上位目標とし、企業誘致や自治会加入促進等を進めると答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/ippan202606.pdf"
+        },
+        {
+          "member": "加藤久美",
+          "kind": "一般質問",
+          "topic": "公有財産の適正運用について問う",
+          "questionSummary": "中村下会館跡地の未活用、里都まち交流拠点の低廉な使用料と公費負担を質問。",
+          "answerSummary": "跡地は生涯学習施設の検討を踏まえ方向性を検討し、交流拠点は公益性から使用料を低廉に設定していると答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/ippan202606.pdf"
+        },
+        {
+          "member": "多田勲",
+          "kind": "一般質問",
+          "topic": "戸村町長の町政総括を問う",
+          "questionSummary": "4年間の基本姿勢、公約達成状況、財政運営、組織づくりを質問。",
+          "answerSummary": "産後ケア、高齢者見守り、補聴器補助等を成果とし、生涯学習施設は検討委員会で整理中と答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/ippan202606.pdf"
+        },
+        {
+          "member": "相原晃一",
+          "kind": "一般質問",
+          "topic": "富士山噴火を見据えた火山防災対策は",
+          "questionSummary": "ドローン活用、ライフライン途絶への備え、自衛隊等との連携、降灰対策体制を質問。",
+          "answerSummary": "町は降灰影響地域で屋内避難が基本とし、国・県と連携して対策を進めると答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/ippan202606.pdf"
+        },
+        {
+          "member": "武井一紀",
+          "kind": "一般質問",
+          "topic": "有害鳥獣と危険生物の対策は",
+          "questionSummary": "イノシシ捕獲強化、狩猟免許取得推進、スズメバチ等の危険生物対策を質問。",
+          "answerSummary": "令和7年度の大型獣捕獲183頭、免許費用の2分の1補助などを答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/ippan202606.pdf"
+        },
+        {
+          "member": "尾尻孝和",
+          "kind": "一般質問",
+          "topic": "中井町水道事業の現状とこれから",
+          "questionSummary": "安い料金と黒字経営の要因、将来の料金改定、ウォーターPPPの検討状況を質問。",
+          "answerSummary": "地下水のみを水源とし浄水施設が不要なこと等を説明。令和10年度21.9％・令和14年度15.5％の改定見通しを示した。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/ippan202606.pdf"
+        },
+        {
+          "member": "曽我尚人",
+          "kind": "一般質問",
+          "topic": "林野火災警報・注意報の運用を問う",
+          "questionSummary": "制度導入の背景、周知方法、制限行為、事前説明を質問。",
+          "answerSummary": "発令は小田原市長が行い、警報時は防災行政無線でも周知すると答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/ippan202606.pdf"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.nakai.kanagawa.jp/material/files/group/22/R806shingi.pdf",
+        "https://www.town.nakai.kanagawa.jp/material/files/group/22/ippan202606.pdf"
+      ]
+    },
+    {
+      "id": "2026-07-extra2",
+      "name": "令和8年第2回臨時会（7月）",
+      "type": "臨時会",
+      "startDate": "2026-07-21",
+      "endDate": "2026-07-21",
+      "status": "held",
+      "overview": "議員辞職許可の報告（関野達夫議員）などと、小中学校屋内運動場への空調設備設置工事の契約締結を全員賛成で可決しました。これにより議員は定数12人・現員11人となりました。",
+      "bills": [
+        {
+          "id": "2026-07-extra2-r1",
+          "number": "報告",
+          "title": "議員辞職許可報告",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/20260721.pdf"
+        },
+        {
+          "id": "2026-07-extra2-r2",
+          "number": "報告",
+          "title": "議会運営委員会委員の選任報告",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/20260721.pdf"
+        },
+        {
+          "id": "2026-07-extra2-e1",
+          "number": "選任",
+          "title": "足柄東部清掃組合議会議員の選任について",
+          "result": "選任",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/20260721.pdf"
+        },
+        {
+          "id": "2026-07-extra2-36",
+          "number": "議案第36号",
+          "title": "工事請負契約の締結について（令和8年度中井町立小中学校屋内運動場空調設備設置等工事）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/20260721.pdf",
+          "summary": "児童・生徒の熱中症リスク低減と指定避難所の機能向上のため小中学校屋内運動場に空調設備を設置。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-07-extra2-e2",
+          "number": "承認",
+          "title": "議員派遣の件について",
+          "result": "承認",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/20260721.pdf"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.town.nakai.kanagawa.jp/material/files/group/22/20260721.pdf"
+      ]
+    },
+    {
+      "id": "2026-09-regular3",
+      "name": "令和8年第3回定例会（9月）",
+      "type": "定例会",
+      "startDate": "2026-09-01",
+      "endDate": "2026-09-11",
+      "status": "held",
+      "overview": "令和9年4月からの下水道使用料改定条例が賛成6・反対4で可決。令和7年度決算6件を認定（一般会計は賛成7・反対3、国保は賛成9・反対1）。特別市の法制化反対を求める意見書2件を可決しました。一般質問は6人。",
+      "bills": [
+        {
+          "id": "2026-09-regular3-c3",
+          "number": "陳情第3号",
+          "title": "国に対し、OTC類似薬の追加負担の実施を見送ることを求める意見書提出の陳情",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "文教民生常任委員会に付託され閉会中継続審査となり、12月定例会で不採択。"
+        },
+        {
+          "id": "2026-09-regular3-c4",
+          "number": "陳情第4号",
+          "title": "国に対し、OTC類似薬の追加負担の実施を見送ることを求める意見書提出の陳情書",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "文教民生常任委員会に付託され閉会中継続審査となり、12月定例会で不採択。"
+        },
+        {
+          "id": "2026-09-regular3-37",
+          "number": "議案第37号",
+          "title": "中井町認可地縁団体印鑑条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "地方自治法施行規則改正に伴う引用条項のずれの改正。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-09-regular3-38",
+          "number": "議案第38号",
+          "title": "中井町公共下水道使用料条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "下水道運営審議会の答申を踏まえ令和9年4月1日以降の下水道使用料を改定。",
+          "vote": "賛成6・反対4（議長除く10人、議会だより第217号）"
+        },
+        {
+          "id": "2026-09-regular3-39",
+          "number": "議案第39号",
+          "title": "令和8年度中井町一般会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "2,308万9千円追加し総額51億8,377万4千円。農道整備1,350万円など。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-09-regular3-40",
+          "number": "議案第40号",
+          "title": "令和8年度中井町介護保険特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "1,127万5千円追加し総額10億5,803万5千円。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-09-regular3-41",
+          "number": "議案第41号",
+          "title": "令和8年度中井町水道事業会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "水道料金減免に係る特別損失576万6千円など。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-09-regular3-42",
+          "number": "議案第42号",
+          "title": "決算の認定について（令和7年度中井町一般会計歳入歳出決算）",
+          "result": "認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "歳入総額52億3,579万1千円、歳出総額47億6,211万9千円、実質収支額4億6,075万5千円。",
+          "vote": "賛成7・反対3（議長除く10人、議会だより第217号）"
+        },
+        {
+          "id": "2026-09-regular3-43",
+          "number": "議案第43号",
+          "title": "決算の認定について（令和7年度中井町国民健康保険特別会計歳入歳出決算）",
+          "result": "認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "歳入総額9億6,838万7千円、歳出総額9億5,788万3千円。",
+          "vote": "賛成9・反対1（議長除く10人、議会だより第217号）"
+        },
+        {
+          "id": "2026-09-regular3-44",
+          "number": "議案第44号",
+          "title": "決算の認定について（令和7年度中井町介護保険特別会計歳入歳出決算）",
+          "result": "認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "歳入総額10億536万4千円、歳出総額9億7,053万9千円。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-09-regular3-45",
+          "number": "議案第45号",
+          "title": "決算の認定について（令和7年度中井町後期高齢者医療事業特別会計歳入歳出決算）",
+          "result": "認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "歳入総額2億2,382万5千円、歳出総額2億1,621万1千円。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-09-regular3-46",
+          "number": "議案第46号",
+          "title": "令和7年度中井町下水道事業会計剰余金の処分及び決算の認定について",
+          "result": "可決及び認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "未処分利益剰余金2,748万1千円のうち2,000万円を組入資本金へ。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-09-regular3-47",
+          "number": "議案第47号",
+          "title": "令和7年度中井町水道事業会計剰余金の処分及び決算の認定について",
+          "result": "可決及び認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "未処分利益剰余金7,893万円のうち7,100万円を処分。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-09-regular3-48",
+          "number": "議案第48号",
+          "title": "中井町教育委員会委員の任命について",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "小澤理嘉氏の再任への同意。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-09-regular3-49",
+          "number": "議案第49号",
+          "title": "特別市の法制化反対を求める意見書の提出について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "議員提出の意見書。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-09-regular3-50",
+          "number": "議案第50号",
+          "title": "特別市の法制化反対を求める意見書の提出について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "議員提出の意見書（同名2件）。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-09-regular3-rep3",
+          "number": "報告第3号",
+          "title": "令和7年度中井町一般会計継続費精算報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "総合計画策定事業、都市計画決定図書作成事業の継続費精算。"
+        },
+        {
+          "id": "2026-09-regular3-rep4",
+          "number": "報告第4号",
+          "title": "健全化判断比率及び資金不足比率の報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "実質赤字比率など4指標と公営企業の資金不足比率の報告。"
+        },
+        {
+          "id": "2026-09-regular3-e1",
+          "number": "承認",
+          "title": "議員派遣の件について",
+          "result": "承認",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf"
+        },
+        {
+          "id": "2026-09-regular3-r1",
+          "number": "報告",
+          "title": "議員・委員派遣結果報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf"
+        },
+        {
+          "id": "2026-09-regular3-k1",
+          "number": "閉会中継続審査",
+          "title": "議会運営及び議会活性化改革に関する調査・検討について",
+          "result": "閉会中の継続審査",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "議会運営委員会。"
+        },
+        {
+          "id": "2026-09-regular3-k2",
+          "number": "閉会中継続審査",
+          "title": "所管事務の調査について（南部地区の産業拠点形成に向けて／投票環境の整備について／今後の水道事業について）",
+          "result": "閉会中の継続審査",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "総務経済常任委員会。"
+        },
+        {
+          "id": "2026-09-regular3-k3",
+          "number": "閉会中継続審査",
+          "title": "付託事項について（陳情第3号・第4号）",
+          "result": "閉会中の継続審査",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "文教民生常任委員会。"
+        },
+        {
+          "id": "2026-09-regular3-k4",
+          "number": "閉会中継続審査",
+          "title": "所管事務の調査について（今後の学校教育について）",
+          "result": "閉会中の継続審査",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+          "summary": "文教民生常任委員会。"
+        }
+      ],
+      "questions": [
+        {
+          "member": "加藤久美",
+          "kind": "一般質問",
+          "topic": "町民に信頼される行政運営について",
+          "questionSummary": "住民監査請求の付帯意見への受け止めと改善、文書主義と説明責任を質問。",
+          "answerSummary": "付帯意見を重く受け止め、随意契約理由の文書記録や研修等で透明性確保に努めると答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609kaitou.pdf"
+        },
+        {
+          "member": "相原晃一",
+          "kind": "一般質問",
+          "topic": "地域資源をつないで、人を呼ぶ観光まちづくりを",
+          "questionSummary": "観光振興の方向性、震生湖を核とした資源連携、観光商品化、交流人口拡大を質問。",
+          "answerSummary": "震生湖の太鼓橋架け替えを再発信の好機とし、近隣からの誘客に取り組むと答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609kaitou.pdf"
+        },
+        {
+          "member": "尾尻孝和",
+          "kind": "一般質問",
+          "topic": "下水道事業の現状と今後の対応は",
+          "questionSummary": "管路調査、耐用年数経過管路の更新、使用料改定と独立採算、ウォーターPPPを質問。",
+          "answerSummary": "令和9年度に平均改定率27.5％の使用料改定答申を踏まえ経営健全化を図ると答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609kaitou.pdf"
+        },
+        {
+          "member": "多田勲",
+          "kind": "一般質問",
+          "topic": "地域公共交通を支える町の役割は",
+          "questionSummary": "路線バス維持、交通空白の解消、高齢者支援、地域の力の活用を質問。",
+          "answerSummary": "路線バスを幹線、オンデマンドバスを枝線と位置付け維持・見直しを図ると答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609kaitou.pdf"
+        },
+        {
+          "member": "岸光男",
+          "kind": "一般質問",
+          "topic": "戸村町政4年間の成果と課題は",
+          "questionSummary": "広域行政、企業誘致、諏訪地区事業、人口増加、文化振興を質問。",
+          "answerSummary": "ごみ処理広域化の負担割合や諏訪地区事業の遅れ見通しなどを答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609kaitou.pdf"
+        },
+        {
+          "member": "曽我尚人",
+          "kind": "一般質問",
+          "topic": "クビアカツヤカミキリの被害拡大防止を",
+          "questionSummary": "町内での確認状況、被害想定、早期発見・防除、通報対応、広域連携を質問。",
+          "answerSummary": "7月13日に成虫3頭等を確認し、施設点検と周知を行ったと答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609kaitou.pdf"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609shingi.pdf",
+        "https://www.town.nakai.kanagawa.jp/material/files/group/22/202609kaitou.pdf"
+      ]
+    },
+    {
+      "id": "2026-11-extra3",
+      "name": "令和8年第3回臨時会（11月）",
+      "type": "臨時会",
+      "startDate": "2026-11-26",
+      "endDate": "2026-11-26",
+      "status": "held",
+      "overview": "人事院勧告に準じた職員・特別職・議員の給与・期末手当改正と関連補正予算9件を、いずれも賛成8・反対2で可決しました。",
+      "bills": [
+        {
+          "id": "2026-11-extra3-51",
+          "number": "議案第51号",
+          "title": "中井町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202611shingi.pdf",
+          "summary": "議員の期末手当支給割合を0.025月引き上げ報酬月額の4.20月分とする。",
+          "vote": "賛成8・反対2（議長除く10人）"
+        },
+        {
+          "id": "2026-11-extra3-52",
+          "number": "議案第52号",
+          "title": "中井町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202611shingi.pdf",
+          "summary": "常勤特別職の期末手当を0.025月引き上げ、地域手当を8％から12％へ引き上げ。",
+          "vote": "賛成8・反対2（議長除く10人）"
+        },
+        {
+          "id": "2026-11-extra3-53",
+          "number": "議案第53号",
+          "title": "中井町職員の給与に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202611shingi.pdf",
+          "summary": "人事院勧告に準じ給料表水準を3.1％引き上げ、期末・勤勉手当を0.025月分引き上げ。",
+          "vote": "賛成8・反対2（議長除く10人）"
+        },
+        {
+          "id": "2026-11-extra3-54",
+          "number": "議案第54号",
+          "title": "中井町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202611shingi.pdf",
+          "summary": "常勤職員の給与改定を踏まえた改正。",
+          "vote": "賛成8・反対2（議長除く10人）"
+        },
+        {
+          "id": "2026-11-extra3-55",
+          "number": "議案第55号",
+          "title": "令和8年度中井町一般会計補正予算（第3号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202611shingi.pdf",
+          "summary": "1,564万円追加し総額51億9,941万4千円。人件費関連。",
+          "vote": "賛成8・反対2（議長除く10人）"
+        },
+        {
+          "id": "2026-11-extra3-56",
+          "number": "議案第56号",
+          "title": "令和8年度中井町国民健康保険特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202611shingi.pdf",
+          "summary": "11万1千円減額し総額10億4,417万2千円。",
+          "vote": "賛成8・反対2（議長除く10人）"
+        },
+        {
+          "id": "2026-11-extra3-57",
+          "number": "議案第57号",
+          "title": "令和8年度中井町介護保険特別会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202611shingi.pdf",
+          "summary": "497万1千円追加し総額10億6,300万6千円。",
+          "vote": "賛成8・反対2（議長除く10人）"
+        },
+        {
+          "id": "2026-11-extra3-58",
+          "number": "議案第58号",
+          "title": "令和8年度中井町下水道事業会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202611shingi.pdf",
+          "summary": "職員人件費954万6千円減額。",
+          "vote": "賛成8・反対2（議長除く10人）"
+        },
+        {
+          "id": "2026-11-extra3-59",
+          "number": "議案第59号",
+          "title": "令和8年度中井町水道事業会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202611shingi.pdf",
+          "summary": "職員人件費545万5千円増額。",
+          "vote": "賛成8・反対2（議長除く10人）"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://www.town.nakai.kanagawa.jp/material/files/group/22/202611shingi.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-regular4",
+      "name": "令和8年第4回定例会（12月）",
+      "type": "定例会",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-04",
+      "status": "held",
+      "overview": "戸村町長の2期目所信表明の後、条例改正9件、中井中央公園の指定管理者指定、補正予算、投票環境の整備に関する要望決議を全員賛成で可決。OTC類似薬と夜勤規制の陳情3件は不採択、町営住宅の陳情は継続審査となりました。一般質問は5人。",
+      "bills": [
+        {
+          "id": "2026-12-regular4-c5",
+          "number": "陳情第5号",
+          "title": "中井町町営住宅の増設、生活保護受給者、障害者の入居要件緩和及び低所得者むけ家賃補助制度の創設に関する陳情",
+          "result": "閉会中の継続審査",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "文教民生常任委員会に付託され、閉会中の継続審査。"
+        },
+        {
+          "id": "2026-12-regular4-c6",
+          "number": "陳情第6号",
+          "title": "夜勤規制と大幅増員で安全・安心の医療・介護の実現を求める陳情書",
+          "result": "不採択",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "文教民生常任委員会審査報告を受け12月4日に不採択。"
+        },
+        {
+          "id": "2026-12-regular4-60",
+          "number": "議案第60号",
+          "title": "中井町税条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "公益信託制度見直しに伴う寄附金税額控除の対象拡大など。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-12-regular4-61",
+          "number": "議案第61号",
+          "title": "中井町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "こども性暴力防止法施行に伴う性暴力防止措置の規定追加。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-12-regular4-62",
+          "number": "議案第62号",
+          "title": "中井町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "こども性暴力防止法施行に伴う性暴力防止措置の規定追加。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-12-regular4-63",
+          "number": "議案第63号",
+          "title": "中井町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "放課後児童支援員の基礎資格要件の緩和。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-12-regular4-64",
+          "number": "議案第64号",
+          "title": "中井町小児医療費の助成に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "オンライン資格確認の導入。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-12-regular4-65",
+          "number": "議案第65号",
+          "title": "中井町ひとり親家庭等の医療費助成に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "オンライン資格確認の導入。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-12-regular4-66",
+          "number": "議案第66号",
+          "title": "中井町国民健康保険条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "感染症に備えた傷病手当金に関する規定の整備。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-12-regular4-67",
+          "number": "議案第67号",
+          "title": "中井町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "し尿処理手数料を月額360円から490円へ見直し。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-12-regular4-68",
+          "number": "議案第68号",
+          "title": "中井町水道事業及び下水道事業の設置等に関する条例の一部を改正する条例",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "地方自治法改正に伴う引用条項のずれの改正。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-12-regular4-69",
+          "number": "議案第69号",
+          "title": "指定管理者の指定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "中井中央公園の指定管理者に中井スポーツパートナーズを指定（令和9年4月1日〜令和14年3月31日）。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-12-regular4-70",
+          "number": "議案第70号",
+          "title": "令和8年度中井町一般会計補正予算（第4号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "4,972万3千円追加し総額52億4,913万7千円。中井中央公園管理事業費2,233万円など。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-12-regular4-71",
+          "number": "議案第71号",
+          "title": "令和8年度中井町国民健康保険特別会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "132万9千円追加し総額10億4,550万1千円。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-12-regular4-72",
+          "number": "議案第72号",
+          "title": "投票環境の整備に関する要望決議について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "議員提出の要望決議。",
+          "vote": "全員賛成（議長除く10人）"
+        },
+        {
+          "id": "2026-12-regular4-r1",
+          "number": "報告",
+          "title": "総務経済常任委員会審査報告（所管事務の調査）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf"
+        },
+        {
+          "id": "2026-12-regular4-r2",
+          "number": "報告",
+          "title": "文教民生常任委員会審査報告（所管事務の調査）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf"
+        },
+        {
+          "id": "2026-12-regular4-e1",
+          "number": "承認",
+          "title": "議員派遣の件について",
+          "result": "承認",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf"
+        },
+        {
+          "id": "2026-12-regular4-r3",
+          "number": "報告",
+          "title": "議員派遣結果報告について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf"
+        },
+        {
+          "id": "2026-12-regular4-k1",
+          "number": "閉会中継続審査",
+          "title": "議会運営及び議会活性化改革に関する調査・検討について",
+          "result": "閉会中の継続審査",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "議会運営委員会。"
+        },
+        {
+          "id": "2026-12-regular4-k2",
+          "number": "閉会中継続審査",
+          "title": "所管事務の調査について（南部地区の産業拠点形成に向けて／今後の水道事業について）",
+          "result": "閉会中の継続審査",
+          "detailStatus": "pending",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+          "summary": "総務経済常任委員会。"
+        }
+      ],
+      "questions": [
+        {
+          "member": "多田勲",
+          "kind": "一般質問",
+          "topic": "戸村町政の2期目のまちづくりは",
+          "questionSummary": "町長選挙結果の評価、1期目の総括と公約、重点政策、協働・協創のまちづくりを質問。",
+          "answerSummary": "公共施設の縮充、移住定住プラットフォーム、学校のあり方などを重点に挙げて答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612kaitou.pdf"
+        },
+        {
+          "member": "加藤久美",
+          "kind": "一般質問",
+          "topic": "監査委員の独立性と公正性の確保について／町営住宅の今後と住宅政策の再考について",
+          "questionSummary": "監査委員選任基準と利益相反、町営住宅の将来方針と住宅困窮者支援を質問。",
+          "answerSummary": "監査委員は法に基づき選任し独立機関であると答弁。町営住宅は2042年の目標使用年数まで維持管理すると答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612kaitou.pdf"
+        },
+        {
+          "member": "曽我尚人",
+          "kind": "一般質問",
+          "topic": "町道の適正管理と今後の担い手は",
+          "questionSummary": "私有地からのはみ出し樹木・雑草、利用されなくなった町道、維持管理の担い手を質問。",
+          "answerSummary": "所有者への管理依頼や委託予算増額、路線廃止も含めた整理を答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612kaitou.pdf"
+        },
+        {
+          "member": "森丈嘉",
+          "kind": "一般質問",
+          "topic": "積極的な情報公開と住民参加による行政活動の推進を",
+          "questionSummary": "協働事業の課題、情報提供の工夫、庁内情報共有、住民参加条例の必要性を質問。",
+          "answerSummary": "自治基本条例の枠組みで個別制度により対応し、新条例は研究すると答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612kaitou.pdf"
+        },
+        {
+          "member": "尾尻孝和",
+          "kind": "一般質問",
+          "topic": "高齢者の緊急時の対応や日常的な見守りへの対応は／町民への説明や対応のあり方は",
+          "questionSummary": "見守り体制の現状と課題、下水道使用料改定の説明のあり方を質問。",
+          "answerSummary": "見守りネットワーク66事業所等との連携を説明し、負担の公平性の説明に他意はないと答弁。",
+          "sourceUrl": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612kaitou.pdf"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612shingi.pdf",
+        "https://www.town.nakai.kanagawa.jp/material/files/group/22/202612kaitou.pdf"
+      ]
+    },
+    {
+      "id": "2027-03-regular1",
+      "name": "令和9年第1回定例会（3月・開催予定）",
+      "type": "定例会",
+      "status": "upcoming",
+      "overview": "開催予定としてのみ触れています。資料は入れていません。",
+      "bills": [],
+      "questions": [],
+      "sourceUrls": []
+    }
+  ],
+  "members": [
+    {
+      "name": "石渡正次",
+      "role": "議長",
+      "faction": "無所属"
+    },
+    {
+      "name": "多田勲",
+      "role": "副議長",
+      "faction": "無所属"
+    },
+    {
+      "name": "曽我尚人",
+      "faction": "無所属"
+    },
+    {
+      "name": "武井一紀",
+      "faction": "無所属"
+    },
+    {
+      "name": "相原晃一",
+      "faction": "無所属"
+    },
+    {
+      "name": "古宮祐二",
+      "faction": "無所属"
+    },
+    {
+      "name": "加藤久美",
+      "faction": "無所属"
+    },
+    {
+      "name": "尾尻孝和",
+      "faction": "日本共産党"
+    },
+    {
+      "name": "井上泰弘",
+      "faction": "無所属"
+    },
+    {
+      "name": "森丈嘉",
+      "faction": "無所属"
+    },
+    {
+      "name": "岸光男",
+      "faction": "無所属"
+    }
+  ],
+  "memberNote": "定数12人・現員11人（欠員1、任期：令和5年4月30日〜令和9年4月29日）。議長・石渡正次、副議長・多田勲。関野達夫議員が令和8年7月に辞職しました。会派の公表は確認できず、政党・無所属の別を掲載しています。",
+  "sources": [
+    {
+      "label": "中井町議会 定例会・臨時会（令和8年）",
+      "url": "https://www.town.nakai.kanagawa.jp/soshiki/gikaijimukyoku/nakaimachigikai/teireikairinjikai/3792.html"
+    },
+    {
+      "label": "議員名簿",
+      "url": "https://www.town.nakai.kanagawa.jp/choseijoho/nakaimachigikai/952.html"
+    },
+    {
+      "label": "議会の構成",
+      "url": "https://www.town.nakai.kanagawa.jp/soshiki/gikaijimukyoku/nakaimachigikai/1/366.html"
+    },
+    {
+      "label": "なかい議会だより第217号",
+      "url": "https://www.town.nakai.kanagawa.jp/material/files/group/22/217all.pdf"
+    },
+    {
+      "label": "なかい議会だより第216号",
+      "url": "https://www.town.nakai.kanagawa.jp/material/files/group/22/216all.pdf"
+    }
+  ]
+}
